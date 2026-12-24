@@ -6,7 +6,7 @@ This is my personal portfolio website showcasing my work in AI systems, full-sta
 
 ## 🌐 Live Portfolio
 
-👉 https://ananya-hebbar-portfolio.vercel.app/
+👉 https://ananya-portfolio-mauve.vercel.app/
 
 ---
 
@@ -28,7 +28,6 @@ Computer Science Engineering student (CGPA 9.36) building real-world systems acr
 * Converts meeting transcripts → structured task boards
 * Priority classification + assignee detection
 * Full-stack deployed system
-* Reduced manual effort by ~60%
 
 ---
 
