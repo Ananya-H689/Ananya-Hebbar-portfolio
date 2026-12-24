@@ -23,11 +23,15 @@ Computer Science Engineering student (CGPA 9.36) building real-world systems acr
 
 ## ⚡ Featured Project
 
-**AI Task Board — NLP Meeting-to-Task Automation**
+**AQUA-STRAT — Marine Plastic Decision Support System** (final-year capstone, team lead of 4)
 
-* Converts meeting transcripts → structured task boards
-* Priority classification + assignee detection
-* Full-stack deployed system
+* Detects plastic in images with YOLOv8 (validation mAP@50 0.750)
+* Forecasts hotspots daily with an LSTM trained on simulated density
+* Scores ecological risk and plans cleanup sites with a Genetic Algorithm
+* Paper accepted at ICIDA 2026 (Springer LNNS)
+* [Live demo](https://aqua-strat-marine-plastic.vercel.app) · [Code](https://github.com/Ananya-H689/Aqua-Strat)
+
+**Also featured:** [CabinMind AI](https://github.com/Ananya-H689/Innovent-Cabinmind-AI) · [AI Task Board](https://github.com/Ananya-H689/AI-Task-Board-Project)
 
 ---
 
