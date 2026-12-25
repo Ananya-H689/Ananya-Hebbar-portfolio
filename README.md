@@ -28,7 +28,7 @@ Computer Science Engineering student (CGPA 9.36) building real-world systems acr
 * Detects plastic in images with YOLOv8 (validation mAP@50 0.750)
 * Forecasts hotspots daily with an LSTM trained on simulated density
 * Scores ecological risk and plans cleanup sites with a Genetic Algorithm
-* Paper accepted at ICIDA 2026 (Springer LNNS)
+* Paper accepted and presented at ICIDA 2026 (Springer LNNS)
 * [Live demo](https://aqua-strat-marine-plastic.vercel.app) · [Code](https://github.com/Ananya-H689/Aqua-Strat)
 
 **Also featured:** [CabinMind AI](https://github.com/Ananya-H689/Innovent-Cabinmind-AI) · [AI Task Board](https://github.com/Ananya-H689/AI-Task-Board-Project)

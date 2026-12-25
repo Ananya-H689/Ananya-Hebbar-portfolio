@@ -187,7 +187,7 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
 
 @media(max-width:1000px){.pgrid,.ach{grid-template-columns:repeat(2,minmax(0,1fr))}.concepts,.certs{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.hgrid,.two,.feat,.chatwrap{grid-template-columns:minmax(0,1fr)}.feat .viz{border-left:0;border-top:1px solid var(--line)}.pcard{width:min(340px,78vw)}.f1{left:-8%}.f2{right:-8%}.f3{left:-10%}nav a.hide{display:none}.scroll-hint{display:none}}
-@media(max-width:600px){.pgrid,.ach,.concepts,.certs{grid-template-columns:minmax(0,1fr)}.wave{display:none}.dock button.play span{display:none}.dock button.play{padding:0 8px}.float{font-size:12px}.float b{font-size:15px}.chat{height:520px}}
+@media(max-width:600px){.pgrid,.ach,.concepts,.certs{grid-template-columns:minmax(0,1fr)}.wave{display:none}.dock button.play span{display:none}.dock button.play{padding:0 8px}.dock{left:auto;right:12px;bottom:12px;transform:none;width:auto;padding:5px;gap:4px}.dock .cap,.dock .stop{display:none}.dock.on{left:12px}.dock.on .cap{display:-webkit-box}.dock.on .stop{display:block}.float{font-size:12px}.float b{font-size:15px}.chat{height:520px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -196,7 +196,7 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
 
 <nav>
   <a class="logo" href="#top">AH</a>
-  <a href="#work">Work</a><a class="hide" href="#research">Research</a><a class="hide" href="#wins">Wins</a><a href="#ask">Ask AI</a><a class="hide" href="#contact">Contact</a>
+  <a href="#work">Work</a><a class="hide" href="#research">Research</a><a class="hide" href="#wins">Wins</a><a href="#ask">Ask NOVA</a><a class="hide" href="#contact">Contact</a>
   <a class="cv" href="assets/Ananya_Hebbar_Resume.pdf" target="_blank" rel="noopener">Resume</a>
 </nav>
 
@@ -210,14 +210,14 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
       <p class="role" aria-live="polite"><span id="type"></span><span class="caret"></span></p>
       <p class="lead">CSE (Honours) at MITE with a 9.36 CGPA. I take AI from idea to deployed product: computer vision, forecasting, optimisation and agents, shipped as live dashboards people can use.</p>
       <div class="cta">
-        <button class="btn p" id="heroPlay" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Let my AI introduce me</button>
+        <button class="btn p" id="heroPlay" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Let NOVA introduce me</button>
         <a class="btn" href="#work">Explore my work</a>
       </div>
     </div>
     <div class="pcard">
       <div class="frame" id="tiltPhoto">
         <img src="assets/ananya-portrait.jpg" alt="Portrait of Ananya Hebbar"/>
-        <div class="ptag"><b>Ananya Hebbar</b><span>AI Engineer · Team Lead · Researcher</span></div>
+        <div class="ptag"><b>Ananya Hebbar</b><span>Aspiring AI/ML Engineer · Team Lead</span></div>
       </div>
       <div class="float f1"><b>9.36</b>CGPA</div>
       <div class="float f2"><b>Springer</b>LNNS paper</div>
@@ -237,7 +237,7 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
 </div></section>
 
 <section class="band" id="work"><div class="wrap">
-  <div class="ph reveal"><div><p class="kicker">Selected work</p><h2>Things I've <span class="g">built &amp; shipped</span></h2></div><p class="d" style="max-width:26em">Live systems with real models behind them. Click through, they're deployed.</p></div>
+  <div class="ph reveal"><div><p class="kicker">Selected work</p><h2>Things I've <span class="g">built &amp; shipped</span></h2></div><p class="d" style="max-width:26em">From trained models to full-stack apps. Projects with a live demo link are deployed.</p></div>
   <article class="glass feat reveal" id="aqua">
     <div class="txt">
       <span class="tag">Flagship · Final-year capstone · Team Lead of 4</span>
@@ -248,9 +248,9 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
     </div>
     <div class="viz"><div class="metrics">
       <div><b class="g">0.750</b><span>mAP50 detection</span></div>
-      <div><b class="g">28</b><span>cleanup sites optimised</span></div>
+      <div><b class="g">49</b><span>cleanup sites (25 Dec 2026 plan)</span></div>
       <div><b class="g">4</b><span>AI modules, one pipeline</span></div>
-      <div><b class="g">LNNS</b><span>Springer paper accepted</span></div>
+      <div><b class="g">LNNS</b><span>paper accepted &amp; presented</span></div>
     </div></div>
   </article>
   <div class="pgrid" id="pgrid"></div>
@@ -296,12 +296,12 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
 
 <section class="band" id="ask"><div class="wrap chatwrap">
   <div class="reveal">
-    <p class="kicker">Ask my AI</p>
+    <p class="kicker">Quick answers</p>
     <h2>Got a question? <span class="g">Ask NOVA.</span></h2>
-    <p class="d" style="margin-top:18px;font-size:17px">NOVA is my portfolio assistant. Ask about projects, research, skills or availability. With voice on, it answers out loud.</p>
+    <p class="d" style="margin-top:18px;font-size:17px">NOVA is a guided Q&amp;A bot I built. It answers from a fixed set of facts about me, not from an LLM. Ask about projects, research, skills or availability. With voice on, it answers out loud.</p>
   </div>
   <div class="glass chat reveal">
-    <div class="chat-h"><div class="orb"></div><div><b>NOVA</b><small>Ananya's AI assistant · online</small></div><button class="spk" id="spk" type="button" aria-pressed="true">Voice on</button></div>
+    <div class="chat-h"><div class="orb"></div><div><b>NOVA</b><small>Guided portfolio Q&amp;A</small></div><button class="spk" id="spk" type="button" aria-pressed="true">Voice on</button></div>
     <div class="log" id="log" aria-live="polite"></div>
     <div class="qchips" id="qchips"></div>
     <form class="ask" id="askf"><input id="q" autocomplete="off" placeholder="Ask anything about Ananya…" aria-label="Your question"/><button aria-label="Send">↑</button></form>
@@ -324,10 +324,10 @@ footer{padding:40px 0 120px;color:var(--mute);font-size:14px;text-align:center;p
 </main>
 <footer>© 2026 Ananya Hebbar · Moodabidri, Karnataka</footer>
 
-<div class="dock" role="region" aria-label="AI voice guide">
-  <button class="play" id="play" type="button"><i id="pi">▶</i><span id="pl">AI voice tour</span></button>
+<div class="dock" role="region" aria-label="Voice guide">
+  <button class="play" id="play" type="button"><i id="pi">▶</i><span id="pl">Voice tour</span></button>
   <div class="wave" id="wave"></div>
-  <div class="cap" id="cap">Tap play and NOVA, my AI guide, will walk you through everything.</div>
+  <div class="cap" id="cap">Tap play and NOVA, my portfolio guide, will walk you through everything.</div>
   <button class="stop" id="stop" type="button" aria-label="Stop tour">■</button>
 </div>
 
@@ -345,14 +345,14 @@ setTimeout(hideBoot,3500);
 
 /* ---------- data ---------- */
 const P=[
- ['CabinMind AI','Tata InnoVent-27 · Team Lead of 5','Edge-AI passenger wellbeing monitoring for aircraft cabins: crew dashboard, AI Copilot, flight-log simulation and computed dehydration-risk logic. Model trained on synthetic sensor data. Round 2 of 7,000+ teams.',['Edge AI','React','AI Copilot','Simulation'],[['Live demo','https://cabinmindaiapp.vercel.app']]],
+ ['CabinMind AI','Tata InnoVent-27 · Team Lead of 5','Edge-AI passenger wellbeing monitoring for aircraft cabins: crew dashboard, AI Copilot, flight-log simulation and computed dehydration-risk logic. Model trained on synthetic sensor data. Round 2 of 7,000+ teams.',['Edge AI','React','AI Copilot','Simulation'],[['Live demo','https://cabinmindaiapp.vercel.app'],['GitHub','https://github.com/Ananya-H689/Innovent-Cabinmind-AI']]],
  ['AI Task Board','Individual · Full stack','Turns messy meeting transcripts into organised task boards using a custom rule-based NLP pipeline, bcrypt auth and REST APIs.',['JavaScript','Node.js','Express','MongoDB','NLP'],[['Live demo','https://ai-task-board-project.vercel.app'],['GitHub','https://github.com/Ananya-H689/AI-Task-Board-Project']]],
- ['ML Model Suite','InternPe · AI/ML','Four end-to-end models: diabetes, car price, IPL score and breast-cancer classification.',['Scikit-Learn','TensorFlow','Keras'],[]],
- ['Movie Ticket Booking','Team of 2 · Databases','Real-time seat allocation with double-booking prevention through SQL constraints and transactions.',['React','Node.js','MySQL'],[]],
- ['Event-Ease','Team of 2 · MERN','Event registration platform with CRUD, participant search, CSV export and MongoDB Atlas.',['MongoDB','Express','React','Node.js'],[]],
+ ['ML Model Suite','InternPe · AI/ML','Four end-to-end models: diabetes, car price, IPL score and breast-cancer classification.',['Scikit-Learn','TensorFlow','Keras'],[['GitHub','https://github.com/Ananya-H689/InternPe-AI-ML-Internship']]],
+ ['Movie Ticket Booking','Team of 2 · Databases','Real-time seat allocation with double-booking prevention through SQL constraints and transactions.',['React','Node.js','MySQL'],[['GitHub','https://github.com/Ananya-H689/Movie-ticket-booking-system-2025']]],
+ ['Event-Ease','Team of 2 · MERN','Event registration platform with CRUD, participant search, CSV export and MongoDB Atlas.',['MongoDB','Express','React','Node.js'],[['GitHub','https://github.com/Ananya-H689/Event-ease-project-2025-']]],
  ['Health Monitor','Team of 4 · Embedded','Real-time heart-rate and temperature monitoring with I2C LCD display and LED alerts.',['Arduino UNO','Sensors','Embedded C'],[]]
 ];
-const C=[['FertAlert','NAIN Ideathon 2026','AI + IoT device concept to detect fertilizer adulteration.'],['AURA DNA™','L’Oréal Brandstorm 2026','AI adaptive fragrance personalised from wearable signals.'],['AIVA','TenzorX 2026','Multi-modal video-KYC pipeline with speech, LLMs and vision.'],['Bio-Patch for Sepsis','Patent-oriented idea','Wearable biomarker sensing for early sepsis detection in ICUs.']];
+const C=[['FertAlert','NAIN Ideathon 2026','AI + IoT device concept to detect fertilizer adulteration.'],['AURA DNA','L’Oréal Brandstorm 2026','AI adaptive fragrance personalised from wearable signals.'],['AIVA','TenzorX 2026','Multi-modal video-KYC pipeline with speech, LLMs and vision.'],['Bio-Patch for Sepsis','Healthcare concept','Wearable biomarker sensing for early sepsis detection in ICUs.']];
 const M=['Flipkart GRiD 8.0','Smart India Hackathon','NAIN Ideathon 2026','L’Oréal Brandstorm 2026','L’Oréal Sustainability Challenge','Prompt Wars','Oracle Academy AI Workshop','.NET meets React Workshop'];
 const S=[['AI / ML','TensorFlow · Keras · Scikit-Learn · Pandas · NumPy · YOLOv8 · OpenCV · LSTM · Genetic Algorithms · NLP'],['Gen AI & Agents','Prompt engineering · AI agents · Google ADK · Gemini API · Claude API · Azure AI Studio · Oracle AI Agent Studio · Agentforce'],['Full stack','React · Node.js · Express · Streamlit · REST · MongoDB · MySQL · Vercel'],['Languages','Python · JavaScript · SQL · C'],['Security','Kali Linux · Nmap · Wireshark · Nessus · UFW'],['Tools','Git · GitHub · Google Colab · UiPath RPA · Arduino']];
 const K=[['Oracle','AI Agent Studio Foundations Associate'],['Microsoft','Azure AI Essentials Professional'],['IIT Kharagpur · NPTEL','Data Mining · Elite + Silver'],['Anthropic','Claude API Certification'],['NVIDIA','AI on Jetson Nano'],['AWS','Foundations of Prompt Engineering'],['Google','5-Day AI Agents Intensive'],['Salesforce','Agentblazer Innovator 2026 · Trailhead Ranger']];
@@ -430,9 +430,9 @@ function say(text,onend){const clean=text.replace(/<[^>]+>/g,' ').replace(/[↗�
  synth.speak(u);setTimeout(()=>{if(!started&&touring)fallback()},1500)}
 
 const TOUR=[
- ['hero',"Hello! I'm NOVA, Ananya's AI assistant. Ananya Hebbar is a Computer Science Honours student at MITE, Moodabidri, with a 9.36 CGPA. She builds AI systems end to end, from training models to shipping live products. Let me show you around."],
+ ['hero',"Hello! I'm NOVA, Ananya's portfolio guide. Ananya Hebbar is a Computer Science Honours student at MITE, Moodabidri, with a 9.36 CGPA. She builds AI systems end to end, from training models to shipping live products. Let me show you around."],
  ['work',"This is her selected work. Everything here is built, and most of it is live and clickable."],
- ['aqua',"Her flagship is AQUA-STRAT, a marine plastic decision support system. YOLOv8 detects plastic, an LSTM forecasts hotspots, Sentinel-2 satellite data gives a cross-check, and a genetic algorithm plans cleanup across 28 sites. She led a team of four, exhibited it, and field-tested it at real beaches."],
+ ['aqua',"Her flagship is AQUA-STRAT, a marine plastic decision support system. YOLOv8 detects plastic, an LSTM forecasts hotspots, Sentinel-2 satellite data gives a cross-check, and a genetic algorithm plans cleanup sites and boat routes. She led a team of four, exhibited it, and field-tested it at real beaches."],
  ['pgrid',"Next, CabinMind AI, an edge AI system that monitors passenger wellbeing in aircraft cabins. She led a team of five to Round 2 of Tata Technologies InnoVent, out of more than seven thousand teams. There's also AI Task Board, which turns meeting transcripts into task boards, plus her machine learning, full stack and embedded projects."],
  ['research',"She doesn't just build, she shares her research. Her AQUA-STRAT paper was accepted and presented at ICIDA 2026, a Springer LNNS conference, with her as corresponding author. She has also interned in AI and machine learning at InternPe, and in cybersecurity at System-Tron."],
  ['wins',"On the competition circuit, she was a Eureka 2025 Zonalist, top 500 out of 43 thousand teams at IIT Bombay, and she has competed in Flipkart GRiD, Smart India Hackathon, L'Oréal Brandstorm and more."],
@@ -441,7 +441,7 @@ const TOUR=[
 ];
 let ti=-1;
 const clearFocus=()=>document.querySelectorAll('.focus').forEach(x=>x.classList.remove('focus'));
-function setBtn(on){$('pi').textContent=on?'❚❚':'▶';$('pl').textContent=on?'Touring…':'AI voice tour'}
+function setBtn(on){document.querySelector('.dock').classList.toggle('on',on);$('pi').textContent=on?'❚❚':'▶';$('pl').textContent=on?'Touring…':'Voice tour'}
 function step(){ti++;clearFocus();
  if(!touring||ti>=TOUR.length){stopTour();$('cap').textContent='Tour complete. Ask NOVA anything in the chat, or tap play to replay.';return}
  const [id,txt]=TOUR[ti],el=$(id);el.scrollIntoView({behavior:reduce?'auto':'smooth',block:(id==='hero'||id==='work')?'start':'center'});
@@ -455,7 +455,7 @@ $('stop').addEventListener('click',()=>{stopTour();$('cap').textContent='Tour st
 /* ---------- NOVA chat ---------- */
 const RS=[
  {k:['who','about','yourself','intro','ananya','tell'],c:'Who is Ananya?',a:`Ananya Hebbar is a CSE (Honours) student at MITE, Moodabidri, batch 2027, with a <b>9.36 CGPA</b>. She builds AI systems end to end and leads teams: AQUA-STRAT (4) and CabinMind AI (5).`},
- {k:['best','top','flagship','aqua','capstone','marine','plastic'],c:'Best project?',a:`Her flagship is <b>AQUA-STRAT</b>: YOLOv8 detection (mAP50 0.750), LSTM hotspot forecasting, Sentinel-2 cross-check and GA cleanup planning across 28 sites. Paper accepted at ICIDA 2026 (Springer LNNS).<div class="mini"><a href="https://aqua-strat-marine-plastic.vercel.app" target="_blank" rel="noopener"><b>Live demo ↗</b> aqua-strat-marine-plastic.vercel.app</a></div>`},
+ {k:['best','top','flagship','aqua','capstone','marine','plastic'],c:'Best project?',a:`Her flagship is <b>AQUA-STRAT</b>: YOLOv8 detection (mAP50 0.750), LSTM hotspot forecasting, Sentinel-2 cross-check and GA cleanup planning with vessel routes. Paper accepted and presented at ICIDA 2026 (Springer LNNS).<div class="mini"><a href="https://aqua-strat-marine-plastic.vercel.app" target="_blank" rel="noopener"><b>Live demo ↗</b> aqua-strat-marine-plastic.vercel.app</a></div>`},
  {k:['project','built','work','demo','live','portfolio'],c:'Live projects',a:`Her live builds:<div class="mini"><a href="https://aqua-strat-marine-plastic.vercel.app" target="_blank" rel="noopener"><b>AQUA-STRAT ↗</b> marine-plastic intervention planner</a><a href="https://cabinmindaiapp.vercel.app" target="_blank" rel="noopener"><b>CabinMind AI ↗</b> edge-AI cabin wellbeing monitor</a><a href="https://ai-task-board-project.vercel.app" target="_blank" rel="noopener"><b>AI Task Board ↗</b> transcript to task board</a></div>`},
  {k:['paper','publication','research','springer','icida','patent'],c:'Research',a:`Her paper <b>“AQUA-STRAT: An Ecosystem-Aware Decision Support System for Marine Plastic Intervention Planning”</b> was accepted and presented at <b>ICIDA 2026</b> (Springer LNNS), with her as corresponding author.`},
  {k:['achiev','award','hackathon','win','competition','innovent','eureka'],c:'Achievements',a:`<ul><li><b>Round 2</b>, Tata InnoVent-27, out of 7,000+ teams (team lead)</li><li><b>Eureka 2025 Zonalist</b>, Top 500 of 43,000+, IIT Bombay</li><li>Springer LNNS paper, ICIDA 2026</li><li>Flipkart GRiD 8.0, SIH, NAIN, L’Oréal Brandstorm</li></ul>`},
@@ -475,7 +475,7 @@ $('qchips').innerHTML=RS.map((r,i)=>`<button type="button" data-i="${i}">${r.c}<
 $('qchips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(RS[b.dataset.i].c)});
 $('askf').addEventListener('submit',e=>{e.preventDefault();const v=$('q').value;$('q').value='';ask(v)});
 $('spk').addEventListener('click',e=>{voiceOn=!voiceOn;e.currentTarget.setAttribute('aria-pressed',voiceOn);e.currentTarget.textContent=voiceOn?'Voice on':'Voice off';if(!voiceOn&&synth&&!touring){synth.cancel();speaking=0}});
-add('ai',`Hi, I'm <b>NOVA</b>, Ananya's AI assistant. Ask me about her projects, research, achievements, or whether she's open to roles.`);
+add('ai',`Hi, I'm <b>NOVA</b>, Ananya's portfolio guide. Ask me about her projects, research, achievements, or whether she's open to roles.`);
 }
 </script>
 </body>
